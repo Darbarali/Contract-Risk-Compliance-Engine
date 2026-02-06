@@ -1,0 +1,131 @@
+/* Main App Styling */
+.stApp {
+    background-color: #0e1117;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background-color: #161b22;
+    border-right: 1px solid #30363d;
+}
+
+/* Headers */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: #f0f6fc !important;
+    font-family: 'Outfit', sans-serif !important;
+    font-weight: 600 !important;
+}
+
+h1 {
+    background: linear-gradient(90deg, #7928ca, #ff0080);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 1rem;
+}
+
+/* Text */
+p,
+li,
+span,
+div,
+label {
+    color: #c9d1d9;
+}
+
+/* Cards / Containers */
+.css-1r6slb0,
+.stDataFrame,
+.stTable {
+    border: 1px solid #30363d;
+    border-radius: 8px;
+    background-color: #0d1117;
+}
+
+/* Buttons */
+.stButton>button {
+    background: linear-gradient(90deg, #7928ca, #ff0080);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 0.5rem 1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.stButton>button:hover {
+    box-shadow: 0 4px 14px 0 rgba(121, 40, 202, 0.39);
+    transform: translateY(-1px);
+    color: white;
+}
+
+/* Inputs */
+.stTextInput>div>div>input,
+.stTextArea>div>div>textarea {
+    background-color: #0d1117;
+    color: #c9d1d9;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+}
+
+.stTextInput>div>div>input:focus,
+.stTextArea>div>div>textarea:focus {
+    border-color: #7928ca;
+    box-shadow: 0 0 0 1px #7928ca;
+}
+
+/* Metrics */
+[data-testid="stMetricValue"] {
+    color: #f0f6fc;
+}
+
+/* Alerts/Status */
+.stAlert {
+    background-color: #161b22;
+    border: 1px solid #30363d;
+}
+
+/* Custom Classes */
+.risk-card-high {
+    border-left: 4px solid #ff4b4b;
+    background-color: rgba(255, 75, 75, 0.1);
+    padding: 1rem;
+    border-radius: 0 8px 8px 0;
+    margin-bottom: 1rem;
+}
+
+.risk-card-medium {
+    border-left: 4px solid #ffa400;
+    background-color: rgba(255, 164, 0, 0.1);
+    padding: 1rem;
+    border-radius: 0 8px 8px 0;
+    margin-bottom: 1rem;
+}
+
+.risk-card-low {
+    border-left: 4px solid #00c853;
+    background-color: rgba(0, 200, 83, 0.1);
+    padding: 1rem;
+    border-radius: 0 8px 8px 0;
+    margin-bottom: 1rem;
+}
+
+.clause-box {
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+.highlight-red {
+    background-color: rgba(255, 75, 75, 0.2);
+    padding: 0 4px;
+    border-radius: 4px;
+}

@@ -1,0 +1,11 @@
+streamlit
+spacy
+nltk
+PyPDF2
+python-docx
+pandas
+openai
+anthropic
+plotly
+fpdf
+google-generativeai
